@@ -1,11 +1,12 @@
-# Hi, I'm John Paul 👋
+# Hi, I'm John Paul Nuñez👋
 
-I'm a BIT-CT student at CTU-SF Camotes, passionate about building modern web applications and keeping systems secure. I'm working toward becoming a full stack web developer with a strong focus on web security and network security. I enjoy learning new technologies, solving problems through code, and building projects that are both functional and secure.
+I'm a Bachelor of Industrial Technology (BIT-CT) student at Cebu Technological University, San Francisco Campus (CTU-SF Camotes), passionate about building modern web applications and keeping systems secure. I'm working toward becoming a full stack web developer with a strong focus on web security and network security. I enjoy learning new technologies, solving problems through code, and building projects that are both functional and secure.
 
 **Username:** johnpaulnunez333-cloud
 
 ## 🎓 Education
-- BIT-CT, CTU-SF Camotes
+- Bachelor of Industrial Technology, major in Computer Technology (BIT-CT)
+- Cebu Technological University, San Francisco Campus (CTU-SF Camotes)
 
 ## 🛠️ Focus
 - Full stack web development
