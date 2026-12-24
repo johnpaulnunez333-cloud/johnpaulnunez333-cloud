@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm John Paul 👋
 
-<!--
-**johnpaulnunez333-cloud/johnpaulnunez333-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BIT-CT student at CTU-SF Camotes, passionate about building modern web applications and keeping systems secure. I'm working toward becoming a full stack web developer with a strong focus on web security and network security. I enjoy learning new technologies, solving problems through code, and building projects that are both functional and secure.
 
-Here are some ideas to get you started:
+**Username:** johnpaulnunez333-cloud
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+- BIT-CT, CTU-SF Camotes
+
+## 🛠️ Focus
+- Full stack web development
+- Web security
+- Network security
+
+## 📫 Contact
+- Email: johnpaulnunez333@gmail.com
+- Portfolio: [my-skills](https://johnpaulnunez333-cloud.github.io/my-skills/)
+- Facebook: [Profile](https://www.facebook.com/share/1EJsNv2qFD/)
